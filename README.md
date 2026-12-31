@@ -32,6 +32,11 @@ Screens are from the web version.
 
 Flutter and Dart.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The source code is in a private repository.
